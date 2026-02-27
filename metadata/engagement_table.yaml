@@ -1,0 +1,36 @@
+table_name: engagement
+version: 1
+
+schema:
+  - name: event_id
+    type: INTEGER
+    required: true
+  - name: student_id
+    type: INTEGER
+    required: true
+  - name: event_type
+    type: VARCHAR
+    required: true
+  - name: event_date
+    type: DATE
+    required: true
+  - name: duration_minutes
+    type: INTEGER
+    required: true
+  - name: campus
+    type: VARCHAR
+    required: true
+
+partition_keys:
+  - year
+  - month
+
+schema_enforcement:
+  strict_types: true
+  reject_unknown_columns: true
+  allow_missing_optional_columns: false
+
+notes: >
+  Version 1 requires exactly the six defined columns.
+  Data is partitioned by year and month folders.
+  

@@ -1,0 +1,6 @@
+event_id,student_id,event_type,event_date,duration_minutes,campus
+6,1006,workshop,2024-10-02,60,StPaul
+7,1007,tutoring,2024-10-03,45,Minneapolis
+8,1008,LMS-log,2024-10-04,15,Online
+9,1009,workshop,2024-10-06,75,Minneapolis
+10,1010,tutoring,2024-10-08,30,StPaul

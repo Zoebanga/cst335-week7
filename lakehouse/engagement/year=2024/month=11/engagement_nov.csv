@@ -1,0 +1,6 @@
+event_id,student_id,event_type,event_date,duration_minutes,campus,delivery_mode
+11,1011,workshop,2024-11-01,60,StPaul,in-person
+12,1012,tutoring,2024-11-03,45,Minneapolis,hybrid
+13,1013,LMS-log,2024-11-04,15,Online,virtual
+14,1014,workshop,2024-11-06,75,Minneapolis,in-person
+15,1015,tutoring,2024-11-08,30,StPaul,hybrid

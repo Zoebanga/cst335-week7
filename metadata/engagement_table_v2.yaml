@@ -1,0 +1,39 @@
+table_name: engagement
+version: 2
+
+schema:
+  - name: event_id
+    type: BIGINT
+    required: true
+  - name: student_id
+    type: BIGINT
+    required: true
+  - name: event_type
+    type: VARCHAR
+    required: true
+  - name: event_date
+    type: DATE
+    required: true
+  - name: duration_minutes
+    type: BIGINT
+    required: true
+  - name: campus
+    type: VARCHAR
+    required: true
+  - name: delivery_mode
+    type: VARCHAR
+    required: false
+
+partition_keys:
+  - year
+  - month
+
+schema_enforcement:
+  strict_types: true
+  reject_unknown_columns: true
+  allow_missing_optional_columns: true
+
+notes: >
+  Version 2 introduces the optional column delivery_mode.
+  Older files remain valid and return NULL for this column.
+  
